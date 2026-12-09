@@ -1,6 +1,6 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-08T21:04:55+00:00",
+  "aggiornato": "2026-12-09T23:50:43+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
     {
@@ -315,14 +315,14 @@
       "area": "La Doganaccia",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "Campo scuola* *Dal 5 all’8 dicembre",
+      "nome": "Campo scuola* *Sab e dom",
       "id": "unknown"
     },
     {
       "area": "La Doganaccia",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "Pista 1* *Dal 5 all’8 dicembre",
+      "nome": "Pista 1* *Sab e dom",
       "id": "unknown"
     },
     {
@@ -406,21 +406,21 @@
       "area": "La Doganaccia",
       "tipo": "Impianti",
       "stato": "Aperto",
-      "nome": "Cutigliano – Doganaccia* *Sab e dom 8-12:50 e 14-17 e dal 5 all’8 dicembre",
+      "nome": "Cutigliano – Doganaccia* *Sab e dom 8-12:50 e 14-17",
       "id": "unknown"
     },
     {
       "area": "La Doganaccia",
       "tipo": "Impianti",
       "stato": "Aperto",
-      "nome": "Campo scuola* *Dal 5 all’8 dicembre",
+      "nome": "Campo scuola* *Sab e dom",
       "id": "unknown"
     },
     {
       "area": "La Doganaccia",
       "tipo": "Impianti",
       "stato": "Aperto",
-      "nome": "Tapis Roulant 1* *Dal 5 all’8 dicembre",
+      "nome": "Tapis Roulant 1* *Sab e dom",
       "id": "unknown"
     },
     {
