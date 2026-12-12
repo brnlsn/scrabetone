@@ -1,21 +1,14 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-11T02:15:33+00:00",
+  "aggiornato": "2026-12-12T02:04:15+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
     {
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "18. Zeno 3",
-      "id": "mp_pista_18"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "19. Stadio da Slalom",
-      "id": "mp_pista_19"
+      "nome": "18b. Campo scuola Ovovia",
+      "id": "mp_pista_18b"
     },
     {
       "area": "Abetone",
@@ -126,8 +119,15 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "18b. Campo scuola Ovovia",
-      "id": "mp_pista_18b"
+      "nome": "18. Zeno 3",
+      "id": "mp_pista_18"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "19. Stadio da Slalom",
+      "id": "mp_pista_19"
     },
     {
       "area": "Abetone",
@@ -203,13 +203,6 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Aperto",
-      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
-      "id": "mp_imp_18"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
       "nome": "26. Seggiovia Quadriposto Passo della Sprella",
       "id": "mp_imp_26"
     },
@@ -275,6 +268,13 @@
       "stato": "Chiuso",
       "nome": "16. Sciovia Monte Gomito",
       "id": "mp_imp_16"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
+      "id": "mp_imp_18"
     },
     {
       "area": "Abetone",
