@@ -1,15 +1,8 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-13T00:48:53+00:00",
+  "aggiornato": "2026-12-14T00:25:22+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "8. Giulio Ferrari",
-      "id": "mp_pista_08"
-    },
     {
       "area": "Abetone",
       "tipo": "Piste",
@@ -30,13 +23,6 @@
       "stato": "Aperto",
       "nome": "19. Stadio da Slalom",
       "id": "mp_pista_19"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "21. Seghi (Zona Pulicchio)",
-      "id": "mp_pista_21"
     },
     {
       "area": "Abetone",
@@ -79,6 +65,13 @@
       "stato": "Chiuso",
       "nome": "7. Selletta",
       "id": "mp_pista_07"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "8. Giulio Ferrari",
+      "id": "mp_pista_08"
     },
     {
       "area": "Abetone",
@@ -154,6 +147,13 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
+      "nome": "21. Seghi (Zona Pulicchio)",
+      "id": "mp_pista_21"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
       "nome": "23. Coppi 1",
       "id": "mp_pista_23"
     },
@@ -196,13 +196,6 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Aperto",
-      "nome": "12. Seggiovia triposto Campo Tennis",
-      "id": "mp_imp_12"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
       "nome": "13. Tapis Roulant Ovovia",
       "id": "mp_imp_13"
     },
@@ -212,13 +205,6 @@
       "stato": "Aperto",
       "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
       "id": "mp_imp_18"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
-      "nome": "20. Seggiovia quadriposto Cà del Cucco - Pulicchio",
-      "id": "mp_imp_20"
     },
     {
       "area": "Abetone",
@@ -287,6 +273,13 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Chiuso",
+      "nome": "12. Seggiovia triposto Campo Tennis",
+      "id": "mp_imp_12"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
       "nome": "14. Seggiovia biposto Villa Imperatori - Selletta",
       "id": "mp_imp_14"
     },
@@ -303,6 +296,13 @@
       "stato": "Chiuso",
       "nome": "19. Sciovia Zeno 3",
       "id": "mp_imp_19"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "20. Seggiovia quadriposto Cà del Cucco - Pulicchio",
+      "id": "mp_imp_20"
     },
     {
       "area": "Abetone",
