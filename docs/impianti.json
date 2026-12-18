@@ -1,22 +1,8 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-17T15:33:24+00:00",
+  "aggiornato": "2026-12-18T15:32:43+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "34. Jolly",
-      "id": "mp_pista_34"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "35. Sprella",
-      "id": "mp_pista_35"
-    },
     {
       "area": "Abetone",
       "tipo": "Piste",
@@ -194,17 +180,17 @@
     },
     {
       "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
-      "nome": "26. Seggiovia Quadriposto Passo della Sprella",
-      "id": "mp_imp_26"
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "34. Jolly",
+      "id": "mp_pista_34"
     },
     {
       "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
-      "nome": "27. Sciovia Jolly",
-      "id": "mp_imp_27"
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "35. Sprella",
+      "id": "mp_pista_35"
     },
     {
       "area": "Abetone",
@@ -303,6 +289,20 @@
       "stato": "Chiuso",
       "nome": "24. Seggiovia Triposto Passo d'Annibale",
       "id": "mp_imp_24"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "26. Seggiovia Quadriposto Passo della Sprella",
+      "id": "mp_imp_26"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "27. Sciovia Jolly",
+      "id": "mp_imp_27"
     },
     {
       "area": "Abetone",
