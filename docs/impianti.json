@@ -1,8 +1,36 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-22T16:26:33+00:00",
+  "aggiornato": "2026-12-23T16:13:49+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "8. Giulio Ferrari",
+      "id": "mp_pista_08"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "28. Passo d'Annibale",
+      "id": "mp_pista_28"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "33. Abetina",
+      "id": "mp_pista_33"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "35. Sprella",
+      "id": "mp_pista_35"
+    },
     {
       "area": "Abetone",
       "tipo": "Piste",
@@ -16,13 +44,6 @@
       "stato": "Chiuso",
       "nome": "7. Selletta",
       "id": "mp_pista_07"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "8. Giulio Ferrari",
-      "id": "mp_pista_08"
     },
     {
       "area": "Abetone",
@@ -154,13 +175,6 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "28. Passo d'Annibale",
-      "id": "mp_pista_28"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
       "nome": "29. Tre Potenze",
       "id": "mp_pista_29"
     },
@@ -175,22 +189,36 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "33. Abetina",
-      "id": "mp_pista_33"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
       "nome": "34. Jolly",
       "id": "mp_pista_34"
     },
     {
       "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "35. Sprella",
-      "id": "mp_pista_35"
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "12. Seggiovia triposto Campo Tennis",
+      "id": "mp_imp_12"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "24. Seggiovia Triposto Passo d'Annibale",
+      "id": "mp_imp_24"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "26. Seggiovia Quadriposto Passo della Sprella",
+      "id": "mp_imp_26"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "28. Sciovia Abetina",
+      "id": "mp_imp_28"
     },
     {
       "area": "Abetone",
@@ -219,13 +247,6 @@
       "stato": "Chiuso",
       "nome": "11. Seggiovia campo scuola Abetone",
       "id": "mp_imp_11"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "12. Seggiovia triposto Campo Tennis",
-      "id": "mp_imp_12"
     },
     {
       "area": "Abetone",
@@ -287,29 +308,141 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Chiuso",
-      "nome": "24. Seggiovia Triposto Passo d'Annibale",
-      "id": "mp_imp_24"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "26. Seggiovia Quadriposto Passo della Sprella",
-      "id": "mp_imp_26"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
       "nome": "27. Sciovia Jolly",
       "id": "mp_imp_27"
     },
     {
-      "area": "Abetone",
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "Campo scuola",
+      "id": "dg_pista_01"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "Pista 1",
+      "id": "dg_pista_02"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Pista 2",
+      "id": "dg_pista_03"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Pista 3",
+      "id": "dg_pista_04"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Pista4",
+      "id": "dg_pista_05"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Chierroni",
+      "id": "dg_pista_06"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Faggio di Maria",
+      "id": "dg_pista_07"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Direttissima",
+      "id": "dg_pista_08"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Angela",
+      "id": "dg_pista_09"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Raccordino",
+      "id": "dg_pista_10"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "Panoramica",
+      "id": "dg_pista_11"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste fondo",
+      "stato": "Chiuso",
+      "nome": "Anello Lazzi – Doganaccia",
+      "id": "dg_fondo_01"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Piste fondo",
+      "stato": "Chiuso",
+      "nome": "Anello Croce – Arcana",
+      "id": "dg_fondo_02"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "Cutigliano – Doganaccia",
+      "id": "unknown"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "Campo scuola",
+      "id": "dg_imp_03"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "Tapis Roulant 1",
+      "id": "dg_imp_05"
+    },
+    {
+      "area": "La Doganaccia",
       "tipo": "Impianti",
       "stato": "Chiuso",
-      "nome": "28. Sciovia Abetina",
-      "id": "mp_imp_28"
+      "nome": "Doganaccia – Croce Arcana",
+      "id": "dg_imp_02"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "Faggio di Maria",
+      "id": "dg_imp_04"
+    },
+    {
+      "area": "La Doganaccia",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "Tapis Roulant 2",
+      "id": "dg_imp_06"
     }
   ]
 }
