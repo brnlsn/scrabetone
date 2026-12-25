@@ -1,6 +1,6 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-24T16:03:03+00:00",
+  "aggiornato": "2026-12-25T16:11:09+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
     {
@@ -58,6 +58,13 @@
       "stato": "Aperto",
       "nome": "28. Passo d'Annibale",
       "id": "mp_pista_28"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "32. Celina Seghi",
+      "id": "mp_pista_32"
     },
     {
       "area": "Abetone",
@@ -184,13 +191,6 @@
       "stato": "Chiuso",
       "nome": "29. Tre Potenze",
       "id": "mp_pista_29"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "32. Celina Seghi",
-      "id": "mp_pista_32"
     },
     {
       "area": "Abetone",
