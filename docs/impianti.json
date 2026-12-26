@@ -1,14 +1,28 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-25T16:11:09+00:00",
+  "aggiornato": "2026-12-26T15:28:19+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
     {
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Aperto",
+      "nome": "7. Selletta",
+      "id": "mp_pista_07"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
       "nome": "8. Giulio Ferrari",
       "id": "mp_pista_08"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "9. Campo scuola Abetone",
+      "id": "mp_pista_09"
     },
     {
       "area": "Abetone",
@@ -98,20 +112,6 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "7. Selletta",
-      "id": "mp_pista_07"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "9. Campo scuola Abetone",
-      "id": "mp_pista_09"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
       "nome": "11. Riva",
       "id": "mp_pista_11"
     },
@@ -196,6 +196,20 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Aperto",
+      "nome": "10. Seggiovia biposto Abetone - Selletta",
+      "id": "mp_imp_10"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "11. Seggiovia campo scuola Abetone",
+      "id": "mp_imp_11"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
       "nome": "12. Seggiovia triposto Campo Tennis",
       "id": "mp_imp_12"
     },
@@ -268,20 +282,6 @@
       "stato": "Chiuso",
       "nome": "9. Tapis Roulant Campo scuola Abetone",
       "id": "mp_imp_09"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "10. Seggiovia biposto Abetone - Selletta",
-      "id": "mp_imp_10"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "11. Seggiovia campo scuola Abetone",
-      "id": "mp_imp_11"
     },
     {
       "area": "Abetone",
