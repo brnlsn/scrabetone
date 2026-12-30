@@ -1,15 +1,8 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-29T16:54:54+00:00",
+  "aggiornato": "2026-12-30T18:34:48+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "7. Selletta",
-      "id": "mp_pista_07"
-    },
     {
       "area": "Abetone",
       "tipo": "Piste",
@@ -28,13 +21,6 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "18b. Campo scuola Ovovia",
-      "id": "mp_pista_18b"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
       "nome": "18. Zeno 3",
       "id": "mp_pista_18"
     },
@@ -42,15 +28,8 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "19. Stadio da Slalom",
-      "id": "mp_pista_19"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "20. Raccordo Pulicchio / Zeno3",
-      "id": "mp_pista_20"
+      "nome": "18b. Campo scuola Ovovia",
+      "id": "mp_pista_18b"
     },
     {
       "area": "Abetone",
@@ -63,22 +42,8 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Aperto",
-      "nome": "25. Raccordo Zeno3 / Pulicchio",
-      "id": "mp_pista_25"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
       "nome": "28. Passo d'Annibale",
       "id": "mp_pista_28"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Aperto",
-      "nome": "32. Celina Seghi",
-      "id": "mp_pista_32"
     },
     {
       "area": "Abetone",
@@ -107,6 +72,13 @@
       "stato": "Chiuso",
       "nome": "6. Chierroni",
       "id": "mp_pista_06"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "7. Selletta",
+      "id": "mp_pista_07"
     },
     {
       "area": "Abetone",
@@ -168,6 +140,20 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
+      "nome": "19. Stadio da Slalom",
+      "id": "mp_pista_19"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "20. Raccordo Pulicchio / Zeno3",
+      "id": "mp_pista_20"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
       "nome": "23. Coppi 1",
       "id": "mp_pista_23"
     },
@@ -177,6 +163,13 @@
       "stato": "Chiuso",
       "nome": "24. Coppi 2",
       "id": "mp_pista_24"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "25. Raccordo Zeno3 / Pulicchio",
+      "id": "mp_pista_25"
     },
     {
       "area": "Abetone",
@@ -194,10 +187,10 @@
     },
     {
       "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
-      "nome": "10. Seggiovia biposto Abetone - Selletta",
-      "id": "mp_imp_10"
+      "tipo": "Piste",
+      "stato": "Chiuso",
+      "nome": "32. Celina Seghi",
+      "id": "mp_pista_32"
     },
     {
       "area": "Abetone",
@@ -219,13 +212,6 @@
       "stato": "Aperto",
       "nome": "13. Tapis Roulant Ovovia",
       "id": "mp_imp_13"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Aperto",
-      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
-      "id": "mp_imp_18"
     },
     {
       "area": "Abetone",
@@ -287,6 +273,13 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Chiuso",
+      "nome": "10. Seggiovia biposto Abetone - Selletta",
+      "id": "mp_imp_10"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
       "nome": "14. Seggiovia biposto Villa Imperatori - Selletta",
       "id": "mp_imp_14"
     },
@@ -296,6 +289,13 @@
       "stato": "Chiuso",
       "nome": "16. Sciovia Monte Gomito",
       "id": "mp_imp_16"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Chiuso",
+      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
+      "id": "mp_imp_18"
     },
     {
       "area": "Abetone",
