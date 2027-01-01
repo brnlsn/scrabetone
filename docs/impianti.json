@@ -1,8 +1,50 @@
 {
   "versione_schema": 2,
-  "aggiornato": "2026-12-31T16:56:12+00:00",
+  "aggiornato": "2027-01-01T17:02:49+00:00",
   "fonte": "https://www.abetone-cutigliano.it/impianti-skipass/",
   "elementi": [
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "8. Giulio Ferrari",
+      "id": "mp_pista_08"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "9. Campo scuola Abetone",
+      "id": "mp_pista_09"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "18. Zeno 3",
+      "id": "mp_pista_18"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "18b. Campo scuola Ovovia",
+      "id": "mp_pista_18b"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "19. Stadio da Slalom",
+      "id": "mp_pista_19"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Piste",
+      "stato": "Aperto",
+      "nome": "28. Passo d'Annibale",
+      "id": "mp_pista_28"
+    },
     {
       "area": "Abetone",
       "tipo": "Piste",
@@ -37,20 +79,6 @@
       "stato": "Chiuso",
       "nome": "7. Selletta",
       "id": "mp_pista_07"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "8. Giulio Ferrari",
-      "id": "mp_pista_08"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "9. Campo scuola Abetone",
-      "id": "mp_pista_09"
     },
     {
       "area": "Abetone",
@@ -112,27 +140,6 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "18. Zeno 3",
-      "id": "mp_pista_18"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "18b. Campo scuola Ovovia",
-      "id": "mp_pista_18b"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
-      "nome": "19. Stadio da Slalom",
-      "id": "mp_pista_19"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
       "nome": "20. Raccordo Pulicchio / Zeno3",
       "id": "mp_pista_20"
     },
@@ -175,13 +182,6 @@
       "area": "Abetone",
       "tipo": "Piste",
       "stato": "Chiuso",
-      "nome": "28. Passo d'Annibale",
-      "id": "mp_pista_28"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Piste",
-      "stato": "Chiuso",
       "nome": "29. Tre Potenze",
       "id": "mp_pista_29"
     },
@@ -191,6 +191,48 @@
       "stato": "Chiuso",
       "nome": "32. Celina Seghi",
       "id": "mp_pista_32"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "11. Seggiovia campo scuola Abetone",
+      "id": "mp_imp_11"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "12. Seggiovia triposto Campo Tennis",
+      "id": "mp_imp_12"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "13. Tapis Roulant Ovovia",
+      "id": "mp_imp_13"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
+      "id": "mp_imp_18"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "23. Seggiovia Quadriposto Val di Luce - M.Gomito",
+      "id": "mp_imp_23"
+    },
+    {
+      "area": "Abetone",
+      "tipo": "Impianti",
+      "stato": "Aperto",
+      "nome": "24. Seggiovia Triposto Passo d'Annibale",
+      "id": "mp_imp_24"
     },
     {
       "area": "Abetone",
@@ -238,27 +280,6 @@
       "area": "Abetone",
       "tipo": "Impianti",
       "stato": "Chiuso",
-      "nome": "11. Seggiovia campo scuola Abetone",
-      "id": "mp_imp_11"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "12. Seggiovia triposto Campo Tennis",
-      "id": "mp_imp_12"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "13. Tapis Roulant Ovovia",
-      "id": "mp_imp_13"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
       "nome": "14. Seggiovia biposto Villa Imperatori - Selletta",
       "id": "mp_imp_14"
     },
@@ -268,13 +289,6 @@
       "stato": "Chiuso",
       "nome": "16. Sciovia Monte Gomito",
       "id": "mp_imp_16"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "18. Telecabina 8 posti Casa cantoniera - M.Gomito",
-      "id": "mp_imp_18"
     },
     {
       "area": "Abetone",
@@ -296,20 +310,6 @@
       "stato": "Chiuso",
       "nome": "22. Seggiovia Quadriposto Tre potenze",
       "id": "mp_imp_22"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "23. Seggiovia Quadriposto Val di Luce - M.Gomito",
-      "id": "mp_imp_23"
-    },
-    {
-      "area": "Abetone",
-      "tipo": "Impianti",
-      "stato": "Chiuso",
-      "nome": "24. Seggiovia Triposto Passo d'Annibale",
-      "id": "mp_imp_24"
     },
     {
       "area": "La Doganaccia",
